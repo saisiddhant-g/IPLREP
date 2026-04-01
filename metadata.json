@@ -1,0 +1,5 @@
+{
+  "name": "IPL Data Dashboard",
+  "description": "A comprehensive dashboard for IPL statistics, featuring team wins and average runs visualization.",
+  "requestFramePermissions": []
+}
